@@ -5,7 +5,7 @@
 # ---------------------------------------------------------------------------
 [versions]
 agp = "9.5.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 composeBom = "2026.11.00"       # آخرین BOM بتا (همراه با Material 3 Expressive)
 material3 = "1.5.0-rc01"          # Material 3 Expressive (بتا/RC آخر)
 coreKtx = "1.19.1"
